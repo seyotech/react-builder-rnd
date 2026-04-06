@@ -1,0 +1,28 @@
+/* Reset basic styles */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden; /* Builder-er nijoswo scrolling thakbe */
+}
+
+.app-container {
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Common button style for Builder */
+button {
+  cursor: pointer;
+  border: 1px solid #d9d9d9;
+  background: #fff;
+  padding: 5px 15px;
+  border-radius: 4px;
+  transition: all 0.3s;
+}
+
+button:hover {
+  border-color: #40a9ff;
+  color: #40a9ff;
+}

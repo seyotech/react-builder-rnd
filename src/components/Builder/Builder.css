@@ -1,0 +1,271 @@
+.builder-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    background-color: #f3f4f6;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.left-sidebar {
+    width: 64px;
+    background: #111827;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px 0;
+    z-index: 10;
+}
+
+.sidebar-logo {
+    margin-bottom: 32px;
+}
+
+.logo-dot {
+    width: 24px;
+    height: 24px;
+    background: #4f46e5;
+    border-radius: 6px;
+}
+
+.sidebar-icon {
+    color: #9ca3af;
+    font-size: 20px;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.2s;
+    margin-bottom: 8px;
+}
+
+.sidebar-icon:hover {
+    color: #fff;
+    background: #1f2937;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-icon.small {
+    font-size: 16px;
+}
+
+/* Workspace */
+.canvas-wrapper {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.top-header {
+    height: 56px;
+    background: #fff;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 5;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.page-title {
+    font-weight: 600;
+    color: #111827;
+}
+
+.status-badge {
+    font-size: 11px;
+    background: #f3f4f6;
+    padding: 2px 8px;
+    border-radius: 12px;
+    color: #6b7280;
+}
+
+.header-center {
+    display: flex;
+    gap: 20px;
+    background: #f9fafb;
+    padding: 4px 16px;
+    border-radius: 8px;
+}
+
+.device-icon {
+    font-size: 18px;
+    color: #9ca3af;
+    cursor: pointer;
+}
+
+.device-icon.active {
+    color: #4f46e5;
+}
+
+.header-right {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-secondary {
+    border: 1px solid #e5e7eb;
+    background: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Canvas Viewports */
+.main-canvas {
+    flex-grow: 1;
+    padding: 40px 20px;
+    overflow-y: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.canvas-content {
+    width: 100%;
+    max-width: 1100px;
+    transition: width 0.3s ease;
+}
+
+.tablet-view .canvas-content {
+    max-width: 768px;
+}
+
+.mobile-view .canvas-content {
+    max-width: 375px;
+}
+
+/* Elements on Canvas */
+.empty-canvas-placeholder {
+    background: white;
+    border: 2px dashed #e5e7eb;
+    border-radius: 12px;
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.placeholder-icon {
+    font-size: 32px;
+    color: #4f46e5;
+    margin-bottom: 16px;
+}
+
+.add-section-btn {
+    margin-top: 24px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.canvas-element {
+    position: relative;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.canvas-element:hover {
+    outline: 2px solid #4f46e5;
+}
+
+.element-label {
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    background: #4f46e5;
+    color: white;
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    display: none;
+}
+
+.canvas-element:hover .element-label {
+    display: block;
+}
+
+.element-placeholder-content {
+    color: #9ca3af;
+    font-size: 14px;
+}
+.editor-sidebar-container {
+    width: 350px;
+    height: 100vh;
+    background: #fff;
+    border-left: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 1000;
+}
+
+.editor-sidebar-header {
+    padding: 16px;
+    border-bottom: 1px solid #f3f4f6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.editor-title { font-weight: 700; font-size: 16px; }
+
+.action-icon { cursor: pointer; padding: 5px; margin-left: 10px; }
+
+.settings-section {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.settings-section label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.setting-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+.editor-footer {
+    margin-top: auto;
+    padding: 16px;
+    border-top: 1px solid #f3f4f6;
+    text-align: center;
+}
+
+.canvas-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
